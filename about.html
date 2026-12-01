@@ -578,135 +578,168 @@
 
         /* FOOTER */
 
-        footer {
-            background: var(--navy-dark);
-            color: #D7E1ED;
-            padding: 70px 0 0;
-        }
+       .cayco-footer {
+    color: white;
+    background: #06264E;
+    border-top: 5px solid #34A853;
+    font-family: Arial, sans-serif;
+}
 
-        .footer-grid {
-            display: grid;
-            grid-template-columns: 1.5fr 1fr 1.2fr 1.2fr;
-            gap: 40px;
-            padding-bottom: 50px;
-        }
+.cayco-footer-main {
+    background: linear-gradient(120deg,#061D3C,#003B75);
+    padding: 55px 0 45px;
+}
 
-        .footer-brand {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            margin-bottom: 20px;
-        }
+.cayco-footer-container {
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1.3fr 1.3fr;
+    gap: 35px;
+}
 
-        .footer-brand img {
-            width: 55px;
-            height: 55px;
-            object-fit: contain;
-            background: #fff;
-            border-radius: 5px;
-        }
+.cayco-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    color: white;
+}
 
-        .footer-brand h3 {
-            color: #fff;
-            font-size: 20px;
-        }
+.cayco-brand img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
 
-        .footer-brand h3 span {
-            display: block;
-            font-size: 10px;
-            color: var(--green);
-            letter-spacing: 1px;
-            font-weight: 500;
-        }
+.cayco-brand h2 {
+    font-size: 23px;
+    color: white;
+}
 
-        .footer-about p {
-            font-size: 13px;
-            color: #B9C9DB;
-            margin-bottom: 20px;
-        }
+.cayco-brand h2 span {
+    color: var(--green);
+}
 
-        .footer-column h4 {
-            color: #fff;
-            font-size: 16px;
-            margin-bottom: 22px;
-            position: relative;
-        }
+.cayco-footer-about p,
+.cayco-footer-column p {
+    color: #d5e1ef;
+    font-size: 13px;
+    line-height: 1.9;
+}
 
-        .footer-column h4::after {
-            content: "";
-            display: block;
-            width: 35px;
-            height: 3px;
-            background: var(--green);
-            margin-top: 10px;
-        }
+.cayco-footer-column h3 {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 22px;
+    padding-left: 12px;
+    border-left: 4px solid var(--green);
+}
 
-        .footer-column ul {
-            list-style: none;
-        }
+.cayco-footer-links {
+    list-style: none;
+}
 
-        .footer-column ul li {
-            margin-bottom: 12px;
-            font-size: 13px;
-        }
+.cayco-footer-links li {
+    margin-bottom: 12px;
+}
 
-        .footer-column ul a {
-            color: #B9C9DB;
-            transition: 0.3s;
-        }
+.cayco-footer-links a {
+    color: #d5e1ef;
+    font-size: 13px;
+    transition: .3s;
+}
 
-        .footer-column ul a:hover {
-            color: var(--green);
-        }
+.cayco-footer-links a:hover {
+    color: var(--green);
+    padding-left: 4px;
+}
 
-        .footer-contact li {
-            display: flex;
-            gap: 12px;
-        }
+.cayco-footer-links a::before {
+    content: "›";
+    color: var(--green);
+    font-size: 19px;
+    margin-right: 10px;
+}
 
-        .footer-contact i {
-            color: var(--green);
-            margin-top: 5px;
-        }
+.cayco-contact-item {
+    margin-bottom: 14px;
+    color: #d5e1ef;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
 
-        .social-links {
-            display: flex;
-            gap: 10px;
-            margin-top: 20px;
-        }
+.cayco-contact-item a {
+    color: #d5e1ef;
+}
 
-        .social-links a {
-            width: 36px;
-            height: 36px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: rgba(255,255,255,0.1);
-            border-radius: 50%;
-            color: #fff;
-            transition: 0.3s;
-        }
+.cayco-social-title {
+    margin: 22px 0 12px;
+    font-size: 14px;
+}
 
-        .social-links a:hover {
-            background: var(--green);
-        }
+.cayco-socials {
+    display: flex;
+    gap: 9px;
+}
 
-        .footer-bottom {
-            border-top: 1px solid rgba(255,255,255,0.12);
-            padding: 22px 0;
-            text-align: center;
-            font-size: 12px;
-            color: #AABBD0;
-        }
+.cayco-socials a {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #174E85;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+    font-weight: bold;
+}
 
-        .footer-bottom p {
-            margin: 4px 0;
-        }
+.cayco-socials a:hover {
+    background: var(--green);
+}
 
-        .footer-bottom strong {
-            color: #fff;
-        }
+.cayco-support-btn {
+    display: inline-block;
+    background: var(--green);
+    color: white;
+    padding: 10px 17px;
+    border-radius: 5px;
+    margin-top: 18px;
+    font-size: 13px;
+    font-weight: bold;
+}
 
+.cayco-footer-bottom {
+    background: #04172F;
+    padding: 20px 0;
+    border-top: 1px solid #30415b;
+}
+
+.cayco-footer-bottom-inner {
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.cayco-footer-bottom p {
+    color: #c5d2e2;
+    font-size: 12px;
+}
+
+.cayco-footer-motto {
+    color: white !important;
+    font-weight: bold;
+    font-style: italic;
+}
+        
         /* RESPONSIVE DESIGN */
 
         @media (max-width: 1000px) {
@@ -1341,162 +1374,174 @@
     </section>
 
     <!-- FOOTER -->
-    <footer>
-        <div class="container">
+   <!-- FOOTER -->
+<footer class="cayco-footer">
 
-            <div class="footer-grid">
+    <div class="cayco-footer-main">
 
-                <!-- Organization -->
-                <div class="footer-about">
-                    <a href="index.html" class="footer-brand">
-                        <img src="logo.jpg" alt="Charity Aid YCO Logo">
+        <div class="cayco-footer-container">
 
-                        <h3>
-                            Charity Aid YCO
-                            <span>EMPOWERING COMMUNITIES</span>
-                        </h3>
-                    </a>
+            <!-- ABOUT -->
 
-                    <p>
-                        Empowering Communities, Transforming Lives
-                        through sustainable development, social justice,
-                        education, health, environmental stewardship
-                        and economic empowerment.
-                    </p>
+            <div class="cayco-footer-about">
 
-                    <div class="social-links">
-                        <a href="https://www.facebook.com/"
-                           aria-label="Facebook">
-                            <i class="fab fa-facebook-f"></i>
-                        </a>
+                <a href="index.html" class="cayco-brand">
+                    <img src="logo.jpg" alt="Charity Aid YCO Logo">
+                    <h2>Charity Aid <span>YCO</span></h2>
+                </a>
 
-                        <a href="https://www.linkedin.com/"
-                           aria-label="LinkedIn">
-                            <i class="fab fa-linkedin-in"></i>
-                        </a>
-
-                        <a href="https://www.instagram.com/"
-                           aria-label="Instagram">
-                            <i class="fab fa-instagram"></i>
-                        </a>
-
-                        <a href="https://x.com/"
-                           aria-label="X">
-                            <i class="fab fa-x-twitter"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Quick Links -->
-                <div class="footer-column">
-                    <h4>Quick Links</h4>
-
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="about.html">About Us</a></li>
-                        <li><a href="Programs.html">Our Programs</a></li>
-                        <li><a href="community.html">Community</a></li>
-                        <li><a href="Contact.html">Contact Us</a></li>
-                        <li><a href="donate.html">Donate</a></li>
-                    </ul>
-                </div>
-
-                <!-- Focus Areas -->
-                <div class="footer-column">
-                    <h4>Our Focus Areas</h4>
-
-                    <ul>
-                        <li><a href="Programs.html">Economic Empowerment</a></li>
-                        <li><a href="Programs.html">Education Support</a></li>
-                        <li><a href="Programs.html">Health & Wellbeing</a></li>
-                        <li><a href="Programs.html">Environmental Sustainability</a></li>
-                        <li><a href="Programs.html">Humanitarian Assistance</a></li>
-                        <li><a href="Programs.html">Social Justice & Inclusion</a></li>
-                    </ul>
-                </div>
-
-                <!-- Contact -->
-                <div class="footer-column">
-                    <h4>Contact Information</h4>
-
-                    <ul class="footer-contact">
-                        <li>
-                            <i class="fas fa-map-marker-alt"></i>
-                            <span>Kenya</span>
-                        </li>
-
-                        <li>
-                            <i class="fas fa-envelope"></i>
-                            <span>
-                                <a href="mailto:charityaidyco@gmail.com">
-                                    charityaidyco@gmail.com
-                                </a>
-                            </span>
-                        </li>
-
-                        <li>
-                            <i class="fas fa-phone"></i>
-                            <span>
-                                <a href="tel:+254104380231">
-                                    +254 104 380 231
-                                </a>
-                            </span>
-                        </li>
-                    </ul>
-
-                    <a href="donate.html"
-                       class="btn btn-green"
-                       style="margin-top:20px;">
-                        Support Our Mission
-                    </a>
-                </div>
+                <p>
+                    Empowering Communities, Transforming Lives through
+                    sustainable development, social justice, education,
+                    health, environmental stewardship and economic
+                    empowerment.
+                </p>
 
             </div>
 
-            <div class="footer-bottom">
-                <p>
-                    &copy; <span id="currentYear"></span>
-                    <strong>Charity Aid YCO.</strong>
-                    All Rights Reserved.
-                </p>
+            <!-- QUICK LINKS -->
 
-                <p>Empowering Communities, Transforming Lives.</p>
-                <p>Building Hope. Creating Opportunities.</p>
+            <div class="cayco-footer-column">
+
+                <h3>Quick Links</h3>
+
+                <ul class="cayco-footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="Programs.html">Our Programs</a></li>
+                    <li><a href="Community.html">Community</a></li>
+                    <li><a href="Contact.html">Contact Us</a></li>
+                    <li><a href="donate.html">Donate</a></li>
+                    <li><a href="registration.html">Register</a></li>
+                </ul>
+
+            </div>
+
+            <!-- FOCUS AREAS -->
+
+            <div class="cayco-footer-column">
+
+                <h3>Our Focus Areas</h3>
+
+                <ul class="cayco-footer-links">
+                    <li><a href="Programs.html">Economic Empowerment</a></li>
+                    <li><a href="Programs.html">Education Support</a></li>
+                    <li><a href="Programs.html">Health &amp; Wellbeing</a></li>
+                    <li><a href="Programs.html">Environmental Sustainability</a></li>
+                    <li><a href="Programs.html">Humanitarian Assistance</a></li>
+                    <li><a href="Programs.html">Social Justice &amp; Inclusion</a></li>
+                </ul>
+
+            </div>
+
+            <!-- CONTACT -->
+
+            <div class="cayco-footer-column">
+
+                <h3>Contact Information</h3>
+
+                <div class="cayco-contact-item">Kenya</div>
+
+                <div class="cayco-contact-item">
+                    ✉
+                    <a href="mailto:charityaidyco@gmail.com">
+                        charityaidyco@gmail.com
+                    </a>
+                </div>
+
+                <div class="cayco-contact-item">
+                    ☎
+                    <a href="tel:+254104380231">
+                        +254 104 380 231
+                    </a>
+                </div>
+
+                <h4 class="cayco-social-title">Follow Us</h4>
+
+                <div class="cayco-socials">
+
+                    <a href="https://www.facebook.com/profile.php?id=61596622811157"
+                       aria-label="Facebook">f</a>
+
+                    <a href="https://www.linkedin.com/company/charity-aid-yco/about/?viewAsMember=true"
+                       aria-label="LinkedIn">in</a>
+
+                    <a href="#"
+                       aria-label="Instagram">◎</a>
+
+                    <a href="#"
+                       aria-label="X">𝕏</a>
+
+                </div>
+
+                <a href="donate.html" class="cayco-support-btn">
+                    Support Our Mission →
+                </a>
+
             </div>
 
         </div>
-    </footer>
+    </div>
 
-    <!-- MOBILE MENU AND YEAR -->
-    <script>
-        const menuToggle = document.getElementById("menuToggle");
-        const navLinks = document.getElementById("navLinks");
+    <!-- FOOTER BOTTOM -->
 
-        menuToggle.addEventListener("click", function () {
-            navLinks.classList.toggle("show");
+    <div class="cayco-footer-bottom">
 
-            const isOpen = navLinks.classList.contains("show");
+        <div class="cayco-footer-bottom-inner">
 
-            menuToggle.setAttribute("aria-expanded", isOpen);
+            <p>
+                © <span id="caycoYear"></span>
+                Charity Aid YCO. All Rights Reserved.
+            </p>
 
-            menuToggle.innerHTML = isOpen
-                ? '<i class="fas fa-times"></i>'
-                : '<i class="fas fa-bars"></i>';
-        });
+            <p class="cayco-footer-motto">
+                Empowering Communities, Transforming Lives.
+            </p>
 
-        // Close mobile menu after selecting a link
-        document.querySelectorAll(".nav-links a").forEach(function (link) {
-            link.addEventListener("click", function () {
-                navLinks.classList.remove("show");
-                menuToggle.setAttribute("aria-expanded", "false");
-                menuToggle.innerHTML = '<i class="fas fa-bars"></i>';
-            });
-        });
+            <p>Building Hope. Creating Opportunities.</p>
 
-        // Automatically update copyright year
-        document.getElementById("currentYear").textContent =
-            new Date().getFullYear();
-    </script>
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- PAGE JAVASCRIPT -->
+
+<script>
+/* MOBILE NAVIGATION */
+
+const menuToggle = document.getElementById("caycoMenuToggle");
+const mainNav = document.getElementById("caycoMainNav");
+
+menuToggle.addEventListener("click", function () {
+
+    mainNav.classList.toggle("show");
+
+    const expanded = mainNav.classList.contains("show");
+
+    menuToggle.setAttribute("aria-expanded", expanded);
+    menuToggle.innerHTML = expanded ? "&times;" : "☰";
+
+});
+
+/* CLOSE MOBILE MENU AFTER SELECTING A LINK */
+
+mainNav.querySelectorAll("a").forEach(function (link) {
+
+    link.addEventListener("click", function () {
+        mainNav.classList.remove("show");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.innerHTML = "☰";
+    });
+
+});
+
+/* COPYRIGHT YEAR */
+
+document.getElementById("caycoYear").textContent =
+    new Date().getFullYear();
+</script>
 
 </body>
 </html>
