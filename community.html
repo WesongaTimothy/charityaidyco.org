@@ -1085,6 +1085,64 @@ a {
 
 }
 
+
+/* HOMEPAGE-MATCHING HEADER */
+.top-bar {
+    background: #002147; color: #fff; padding: 8px 8%;
+    display: flex; justify-content: space-between; gap: 15px; font-size: 13px;
+}
+.top-bar a { color: #fff; text-decoration: none; }
+body > header {
+    background: #fff; padding: 12px 8%; display: flex;
+    justify-content: space-between; align-items: center; gap: 22px;
+    box-shadow: 0 2px 20px rgba(0,0,0,.08); position: sticky; top: 0; z-index: 999;
+}
+body > header .logo { display: flex; align-items: center; gap: 15px; flex-shrink: 0; }
+body > header .logo img { height: 65px; width: auto; object-fit: contain; }
+body > header .logo-text { font-size: 25px; font-weight: 700; color: #003D99; white-space: nowrap; }
+body > header nav ul { display: flex; align-items: center; list-style: none; flex-wrap: wrap; gap: 4px; }
+body > header nav ul li { margin-left: 18px; }
+body > header nav ul li a { text-decoration: none; color: #333; font-weight: 600; font-size: 14px; transition: .3s; }
+body > header nav ul li a:hover, body > header nav ul li a[aria-current="page"] { color: #2E8B57; }
+body > header nav ul li a.donate-btn { background: #F4B400; color: #002147; padding: 9px 18px; border-radius: 5px; }
+body > header nav ul li a.donate-btn:hover { background: #2E8B57; color: #fff; }
+
+/* COMPACT FOOTER: homepage colours and layout, reduced vertical spacing */
+.cayco-footer-main { padding: 28px 0 22px !important; }
+.cayco-footer-container { gap: 22px !important; }
+.cayco-footer-about p, .cayco-footer-column p { line-height: 1.55 !important; }
+.cayco-footer-column h3 { margin-bottom: 12px !important; }
+.cayco-footer-links li { margin-bottom: 5px !important; }
+.cayco-footer-links a { line-height: 1.45 !important; }
+.cayco-social-title { margin-top: 12px !important; margin-bottom: 8px !important; }
+.cayco-support-btn { margin-top: 10px !important; padding: 8px 14px !important; }
+.cayco-footer-bottom { padding: 11px 0 !important; }
+.cayco-footer-bottom-inner { gap: 8px !important; }
+.cayco-footer-bottom p { margin: 0 !important; }
+
+@media (max-width: 1050px) {
+    body > header { padding-left: 5%; padding-right: 5%; }
+    body > header nav ul li { margin-left: 10px; }
+    body > header nav ul li a { font-size: 13px; }
+    body > header .logo-text { font-size: 21px; }
+}
+@media (max-width: 780px) {
+    .top-bar { padding: 8px 5%; font-size: 12px; }
+    body > header { align-items: flex-start; flex-direction: column; padding: 12px 5%; }
+    body > header nav { width: 100%; }
+    body > header nav ul { justify-content: flex-start; gap: 8px 14px; }
+    body > header nav ul li { margin-left: 0; }
+    body > header nav ul li a { font-size: 13px; }
+    .cayco-footer-container { grid-template-columns: repeat(2, minmax(0,1fr)) !important; }
+}
+@media (max-width: 520px) {
+    .top-bar { flex-direction: column; gap: 2px; }
+    body > header .logo img { height: 52px; }
+    body > header .logo-text { font-size: 19px; }
+    .cayco-footer-container { grid-template-columns: 1fr !important; gap: 18px !important; }
+    .cayco-footer-bottom-inner { flex-direction: column; text-align: center; }
+}
+
 </style>
    </style>
 
@@ -1107,45 +1165,32 @@ a {
      HEADER
 ===================================== -->
 
-<header class="site-header">
+<!-- TOP BAR -->
 
-    <div class="header-inner">
+<div class="top-bar">
+<div>charityaidyco@gmail.com</div>
+<div>+254 104 380 231</div>
+</div>
 
-        <a href="index.html" class="brand">
+<!-- HEADER -->
 
-            <img src="logo.jpg" alt="Charity Aid YCO">
+<header>
 
-            <div class="brand-name">
-                Charity Aid <span>YCO</span>
-                <small>EMPOWERING COMMUNITIES</small>
-            </div>
+<div class="logo">
+<img src="logo.jpg" alt="Charity Aid YCO Logo">
+<div class="logo-text">Charity Aid YCO</div>
+</div>
 
-        </a>
-
-        <button class="menu-toggle"
-                id="menuToggle"
-                aria-label="Open navigation"
-                aria-expanded="false">
-            ☰
-        </button>
-
-        <nav class="main-nav" id="mainNav">
-
-            <a href="index.html">Home</a>
-
-            <a href="Home.html">About Us</a>
-
-            <a href="Programs.html">Programs</a>
-
-            <a href="Community.html" class="active">Community</a>
-
-            <a href="contact.html">Contact</a>
-
-            <a href="donate.html" class="nav-donate">Donate</a>
-
-        </nav>
-
-    </div>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="Programs.html">Programs</a></li>
+<li><a href="community.html" aria-current="page">Community</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="donate.html" class="donate-btn">Donate</a></li>
+</ul>
+</nav>
 
 </header>
 
@@ -2053,87 +2098,66 @@ a {
 
         <div class="cayco-footer-container">
 
-
             <!-- ABOUT -->
+
             <div class="cayco-footer-about">
 
                 <a href="index.html" class="cayco-brand">
-
-                    <img src="logo.jpg"
-                         alt="Charity Aid YCO Logo">
-
-                    <h2>
-                        Charity Aid <span>YCO</span>
-                    </h2>
-
+                    <img src="logo.jpg" alt="Charity Aid YCO Logo">
+                    <h2>Charity Aid <span>YCO</span></h2>
                 </a>
 
                 <p>
-                    Empowering Communities, Transforming Lives
-                    through sustainable development, social justice,
-                    education, health, environmental stewardship
-                    and economic empowerment.
+                    Empowering Communities, Transforming Lives through
+                    sustainable development, social justice, education,
+                    health, environmental stewardship and economic
+                    empowerment.
                 </p>
 
             </div>
 
-
             <!-- QUICK LINKS -->
+
             <div class="cayco-footer-column">
 
                 <h3>Quick Links</h3>
 
                 <ul class="cayco-footer-links">
-
                     <li><a href="index.html">Home</a></li>
-
-                    <li><a href="Home.html">About Us</a></li>
-
+                    <li><a href="about.html">About Us</a></li>
                     <li><a href="Programs.html">Our Programs</a></li>
-
                     <li><a href="Community.html">Community</a></li>
-
                     <li><a href="Contact.html">Contact Us</a></li>
-
                     <li><a href="donate.html">Donate</a></li>
-
+                    <li><a href="registration.html">Register</a></li>
                 </ul>
 
             </div>
 
-
             <!-- FOCUS AREAS -->
+
             <div class="cayco-footer-column">
 
                 <h3>Our Focus Areas</h3>
 
                 <ul class="cayco-footer-links">
-
                     <li><a href="Programs.html">Economic Empowerment</a></li>
-
                     <li><a href="Programs.html">Education Support</a></li>
-
-                    <li><a href="Programs.html">Health & Wellbeing</a></li>
-
+                    <li><a href="Programs.html">Health &amp; Wellbeing</a></li>
                     <li><a href="Programs.html">Environmental Sustainability</a></li>
-
                     <li><a href="Programs.html">Humanitarian Assistance</a></li>
-
-                    <li><a href="Programs.html">Social Justice & Inclusion</a></li>
-
+                    <li><a href="Programs.html">Social Justice &amp; Inclusion</a></li>
                 </ul>
 
             </div>
 
-
             <!-- CONTACT -->
+
             <div class="cayco-footer-column">
 
                 <h3>Contact Information</h3>
 
-                <div class="cayco-contact-item">
-                    Kenya
-                </div>
+                <div class="cayco-contact-item">Kenya</div>
 
                 <div class="cayco-contact-item">
                     ✉
@@ -2149,42 +2173,41 @@ a {
                     </a>
                 </div>
 
-                <h4 class="cayco-social-title">
-                    Follow Us
-                </h4>
+                <h4 class="cayco-social-title">Follow Us</h4>
 
                 <div class="cayco-socials">
 
-                    <a href="https://www.facebook.com/profile.php?id=61596622811157" aria-label="Facebook">f</a>
+                    <a href="https://www.facebook.com/profile.php?id=61596622811157"
+                       aria-label="Facebook">f</a>
 
-                    <a href="https://www.linkedin.com/company/charity-aid-yco/about/?viewAsMember=true" aria-label="LinkedIn">in</a>
+                    <a href="https://www.linkedin.com/company/charity-aid-yco/about/?viewAsMember=true"
+                       aria-label="LinkedIn">in</a>
 
-                   <a href="#" aria-label="Instagram">
-  <i class="fab fa-instagram"></i>
-</a>
+                    <a href="#"
+                       aria-label="Instagram">◎</a>
 
-                    <a href="#" aria-label="X">𝕏</a>
+                    <a href="#"
+                       aria-label="X">𝕏</a>
 
                 </div>
 
-                <a href="donate.html"
-                   class="cayco-support-btn">
+                <a href="donate.html" class="cayco-support-btn">
                     Support Our Mission →
                 </a>
 
             </div>
 
         </div>
-
     </div>
 
+    <!-- FOOTER BOTTOM -->
 
     <div class="cayco-footer-bottom">
 
         <div class="cayco-footer-bottom-inner">
 
             <p>
-                © <span id="caycoYear">2027</span>
+                © <span id="caycoYear"></span>
                 Charity Aid YCO. All Rights Reserved.
             </p>
 
@@ -2192,9 +2215,7 @@ a {
                 Empowering Communities, Transforming Lives.
             </p>
 
-            <p>
-                Building Hope. Creating Opportunities.
-            </p>
+            <p>Building Hope. Creating Opportunities.</p>
 
         </div>
 
@@ -2208,23 +2229,6 @@ a {
 ===================================== -->
 
 <script>
-
-// MOBILE NAVIGATION
-
-const menuToggle = document.getElementById("menuToggle");
-const mainNav = document.getElementById("mainNav");
-
-menuToggle.addEventListener("click", function() {
-
-    mainNav.classList.toggle("show");
-
-    const expanded = mainNav.classList.contains("show");
-
-    menuToggle.setAttribute("aria-expanded", expanded);
-
-    menuToggle.innerHTML = expanded ? "&times;" : "☰";
-
-});
 
 
 // COPYRIGHT YEAR
